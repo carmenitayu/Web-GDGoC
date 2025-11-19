@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WISHZEN</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Hi+Melody" rel="stylesheet">
+
+  <style>
+    .hi-melody { font-family: "Hi Melody", sans-serif !important; }
+    .boogaloo { font-family: "Boogaloo", cursive !important; }
+  </style>
+</head>
+<body class="bg-[url('https://i.pinimg.com/1200x/ff/fd/f3/fffdf3944d05fe17de3be790cc8063c8.jpg')] bg-cover bg-center min-h-screen flex items-center justify-center p-4">
+
+  <div class="bg-white p-8 rounded-2xl shadow-xl w-full max-w-sm text-center">
+    <h1 class="text-3xl font-bold mb-4 hi-melody" style="color: #c0a88c;">
+      당신은 유시를 얼마나 사랑합니까?
+      
+    </h1>
+
+    <p id="counter" class="text-6xl font-bold mb-6" style="color: #c0a88c;">0</p>
+
+    <div class="flex gap-3 justify-center mb-6">
+      <button id="decrease" class="px-4 py-2 bg-[#E9B7C6] text-white rounded-xl hover:bg-[#F7CFD8] boogaloo">Kurang</button>
+      <button id="reset" class="px-4 py-2 bg-[#387bbe] text-white rounded-xl hover:bg-[#b4d6f7] boogaloo">Reset</button>
+      <button id="increase" class="px-4 py-2 bg-[#6F5FA3] text-white rounded-xl hover:bg-[#8E7DBE] boogaloo">Tambah</button>
+    </div>
+
+    <div class="mt-4">
+      <button id="auto" class="px-4 py-2 w-full bg-[#FEEC37] text-[#667BC6] rounded-xl hover:bg-[#fff08d] boogaloo">
+        Otomatis nih, kak!
+      </button>
+    </div>
+
+    <div class="mt-4 flex gap-3 justify-center">
+      <button id="play-music" class="px-4 py-2 bg-[#5F8B4C] text-white rounded-xl boogaloo hover:bg-[#C7DB9C]">Putar Lagu</button>
+      <button id="pause-music" class="px-4 py-2 bg-[#EC7FA9] text-white rounded-xl boogaloo hover:bg-[#FFB8E0]">Stop Lagu</button>
+    </div>
+  </div>
+
+ 
+    <audio id="background-music" src="perintilan/NCT WISH - 내 얘길 들어봐 A-ing (Clean ver.).mp3" loop></audio>
+
+  <style>
+    
+  @keyframes pulse-once {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+  }
+
+  .heart-pulse {
+      animation: pulse-once 0.3s ease-out;
+  }
+</style>
+  <script src="mau yushi pls kakkkkk.js"></script>
+</body>
+</html>
